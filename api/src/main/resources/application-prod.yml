@@ -1,0 +1,33 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:ai_fitness}
+    username: ${DB_USERNAME:postgres}
+    password: ${DB_PASSWORD}
+  
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+      password: ${REDIS_PASSWORD:}
+
+logging:
+  level:
+    root: WARN
+    com.fitness: INFO
+
+# 生产环境 JWT 配置
+jwt:
+  secret: ${JWT_SECRET}
+  expiration: 604800000
+
+# 微信小程序配置
+wechat:
+  mini-program:
+    app-id: ${WECHAT_APP_ID}
+    app-secret: ${WECHAT_APP_SECRET}
+
+# AI 配置
+ai:
+  api:
+    key: ${AI_API_KEY}
+    base-url: ${AI_BASE_URL:https://api.openai.com/v1}

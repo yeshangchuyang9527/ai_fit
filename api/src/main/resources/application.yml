@@ -1,0 +1,98 @@
+spring:
+  application:
+    name: ai-fitness-backend
+  
+  profiles:
+    active: dev
+  
+  # 数据源配置
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://localhost:5432/ai_fitness?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai
+    username: root
+    password: ai_fit
+    hikari:
+      minimum-idle: 5
+      maximum-pool-size: 20
+      connection-timeout: 30000
+      idle-timeout: 600000
+      max-lifetime: 1800000
+  
+  # Redis 配置
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      password: 
+      database: 0
+      timeout: 5000ms
+      lettuce:
+        pool:
+          max-active: 8
+          max-idle: 8
+          min-idle: 0
+          max-wait: -1ms
+  
+  # Jackson 配置
+  jackson:
+    time-zone: Asia/Shanghai
+    date-format: yyyy-MM-dd HH:mm:ss
+    default-property-inclusion: non_null
+    serialization:
+      write-dates-as-timestamps: false
+
+# MyBatis-Plus 配置
+mybatis-plus:
+  mapper-locations: classpath:mapper/*.xml
+  type-aliases-package: com.fitness.entity
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.slf4j.Slf4jImpl
+  global-config:
+    db-config:
+      id-type: auto
+      logic-delete-field: deletedAt
+      logic-delete-value: now()
+      logic-not-delete-value: 'null'
+
+# JWT 配置
+jwt:
+  secret: your-secret-key-at-least-256-bits-long-for-hs512-algorithm-change-this-in-production
+  expiration: 604800000 # 7 天（毫秒）
+
+# 微信小程序配置
+wechat:
+  mini-program:
+    app-id: your-app-id
+    app-secret: your-app-secret
+
+# AI 配置
+ai:
+  api:
+    key: your-openai-api-key
+    base-url: https://api.openai.com/v1
+  model:
+    default: gpt-4
+    chat: gpt-3.5-turbo
+
+# 服务器配置
+server:
+  port: 8003
+  servlet:
+    context-path: /
+
+# 日志配置
+logging:
+  level:
+    root: INFO
+    com.fitness: DEBUG
+  file:
+    name: logs/ai-fitness.log
+  pattern:
+    console: '%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{50} - %msg%n'
+
+# Knife4j 配置
+knife4j:
+  enable: true
+  setting:
+    language: zh_cn
