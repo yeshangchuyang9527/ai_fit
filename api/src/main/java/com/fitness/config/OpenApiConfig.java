@@ -8,13 +8,13 @@ import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 
 /**
- * Knife4j (Swagger) 配置
- * 
+ * Springdoc OpenAPI 配置
+ *
  * @author AI Fitness Team
  * @since 2025-12-17
  */
 @Configuration
-public class Knife4jConfig {
+public class OpenApiConfig {
 
     @Bean
     public OpenAPI customOpenAPI() {
