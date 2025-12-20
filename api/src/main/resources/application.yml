@@ -96,3 +96,11 @@ knife4j:
   enable: true
   setting:
     language: zh_cn
+
+deepseek:
+  api-key: sk-fdc0a5bffa074e5da7fce60914382c17
+  base-url: https://api.deepseek.com/v1
+  model: deepseek-chat
+  timeout: 60
+  max-tokens: 2000
+  temperature: 0.7
