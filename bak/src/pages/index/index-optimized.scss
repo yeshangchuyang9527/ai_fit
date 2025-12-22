@@ -1,0 +1,268 @@
+/**
+ * 优化后的首页样式
+ * 
+ * 设计原则:
+ * - 通过字体和间距体现层级
+ * - 不堆功能,聚焦核心信息
+ * - 主按钮有克制点击反馈
+ * - Skeleton 加载状态
+ */
+
+.home-page {
+  min-height: 100vh;
+  background-color: #F8FAFC;
+}
+
+.content {
+  height: 100vh;
+  padding-bottom: 80px;
+}
+
+// ==================== Skeleton 加载状态 ====================
+
+.skeleton-container {
+  padding: 24px 16px;
+}
+
+.skeleton-status {
+  margin-bottom: 32px;
+}
+
+.skeleton {
+  background: linear-gradient(90deg, #F1F5F9 25%, #E2E8F0 50%, #F1F5F9 75%);
+  background-size: 200% 100%;
+  animation: skeleton-loading 1.5s ease-in-out infinite;
+  border-radius: 4px;
+  margin-bottom: 12px;
+}
+
+.skeleton-title {
+  height: 32px;
+  width: 60%;
+}
+
+.skeleton-text {
+  height: 20px;
+  width: 40%;
+}
+
+.skeleton-button {
+  height: 56px;
+  width: 100%;
+  border-radius: 12px;
+}
+
+@keyframes skeleton-loading {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+// ==================== 今日状态 ====================
+
+.today-status {
+  padding: 32px 24px;
+  background: linear-gradient(135deg, #2563EB 0%, #3B82F6 100%);
+  margin: 16px;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.status-badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  padding: 6px 12px;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+}
+
+.badge-text {
+  font-size: 12px;
+  color: #FFFFFF;
+  font-weight: 500;
+}
+
+.status-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #FFFFFF;
+  text-align: center;
+  margin-bottom: 16px;
+  line-height: 36px;
+}
+
+.streak-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background-color: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+}
+
+.streak-icon {
+  font-size: 16px;
+}
+
+.streak-text {
+  font-size: 14px;
+  color: #FFFFFF;
+  font-weight: 500;
+}
+
+// ==================== 上次训练摘要 ====================
+
+.last-training {
+  margin: 0 16px 24px;
+}
+
+.section-label {
+  font-size: 12px;
+  color: #64748B;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.training-summary {
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.summary-type {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0F172A;
+}
+
+.summary-duration {
+  font-size: 16px;
+  font-weight: 600;
+  color: #2563EB;
+}
+
+.summary-date {
+  font-size: 14px;
+  color: #64748B;
+}
+
+// ==================== 主行动按钮 ====================
+
+.main-action {
+  margin: 0 16px 32px;
+}
+
+.action-btn {
+  width: 100%;
+  height: 56px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 200ms cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+  
+  &:active {
+    transform: scale(0.98);
+  }
+  
+  &.primary {
+    background-color: #2563EB;
+    
+    &:active {
+      background-color: #1D4ED8;
+    }
+  }
+}
+
+.action-text {
+  font-size: 18px;
+  font-weight: 600;
+  color: #FFFFFF;
+  letter-spacing: 0.5px;
+}
+
+// ==================== 最近记录 ====================
+
+.recent-section {
+  margin: 0 16px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.section-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #0F172A;
+}
+
+.section-more {
+  font-size: 14px;
+  color: #2563EB;
+  font-weight: 500;
+}
+
+.record-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.record-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+  transition: all 200ms cubic-bezier(0.4, 0, 0.2, 1);
+  
+  &:active {
+    transform: scale(0.98);
+    background-color: #F8FAFC;
+  }
+}
+
+.record-left {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.record-type {
+  font-size: 16px;
+  font-weight: 600;
+  color: #0F172A;
+}
+
+.record-date {
+  font-size: 12px;
+  color: #64748B;
+}
+
+.record-sets {
+  font-size: 16px;
+  font-weight: 600;
+  color: #2563EB;
+}

@@ -1,0 +1,319 @@
+/**
+ * 全局样式
+ * 基于 8px 网格系统的基础样式定义
+ */
+
+// 重置样式
+page {
+  background-color: #F8F8F8;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #1A1A1A;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+}
+
+view, text, image {
+  box-sizing: border-box;
+}
+
+// 通用布局类
+.flex {
+  display: flex;
+}
+
+.flex-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.flex-1 {
+  flex: 1;
+}
+
+// 间距类
+.p-xs { padding: 4px; }
+.p-s { padding: 8px; }
+.p-m { padding: 12px; }
+.p-l { padding: 16px; }
+.p-xl { padding: 24px; }
+.p-xxl { padding: 32px; }
+
+.pt-xs { padding-top: 4px; }
+.pt-s { padding-top: 8px; }
+.pt-m { padding-top: 12px; }
+.pt-l { padding-top: 16px; }
+.pt-xl { padding-top: 24px; }
+.pt-xxl { padding-top: 32px; }
+
+.pb-xs { padding-bottom: 4px; }
+.pb-s { padding-bottom: 8px; }
+.pb-m { padding-bottom: 12px; }
+.pb-l { padding-bottom: 16px; }
+.pb-xl { padding-bottom: 24px; }
+.pb-xxl { padding-bottom: 32px; }
+
+.pl-xs { padding-left: 4px; }
+.pl-s { padding-left: 8px; }
+.pl-m { padding-left: 12px; }
+.pl-l { padding-left: 16px; }
+.pl-xl { padding-left: 24px; }
+
+.pr-xs { padding-right: 4px; }
+.pr-s { padding-right: 8px; }
+.pr-m { padding-right: 12px; }
+.pr-l { padding-right: 16px; }
+.pr-xl { padding-right: 24px; }
+
+.m-xs { margin: 4px; }
+.m-s { margin: 8px; }
+.m-m { margin: 12px; }
+.m-l { margin: 16px; }
+.m-xl { margin: 24px; }
+.m-xxl { margin: 32px; }
+
+.mt-xs { margin-top: 4px; }
+.mt-s { margin-top: 8px; }
+.mt-m { margin-top: 12px; }
+.mt-l { margin-top: 16px; }
+.mt-xl { margin-top: 24px; }
+.mt-xxl { margin-top: 32px; }
+
+.mb-xs { margin-bottom: 4px; }
+.mb-s { margin-bottom: 8px; }
+.mb-m { margin-bottom: 12px; }
+.mb-l { margin-bottom: 16px; }
+.mb-xl { margin-bottom: 24px; }
+.mb-xxl { margin-bottom: 32px; }
+
+.ml-xs { margin-left: 4px; }
+.ml-s { margin-left: 8px; }
+.ml-m { margin-left: 12px; }
+.ml-l { margin-left: 16px; }
+.ml-xl { margin-left: 24px; }
+
+.mr-xs { margin-right: 4px; }
+.mr-s { margin-right: 8px; }
+.mr-m { margin-right: 12px; }
+.mr-l { margin-right: 16px; }
+.mr-xl { margin-right: 24px; }
+
+// 文字样式类
+.text-primary { color: #1A1A1A; }
+.text-secondary { color: #666666; }
+.text-disabled { color: #AAAAAA; }
+.text-white { color: #FFFFFF; }
+.text-error { color: #FF3B30; }
+.text-success { color: #34C759; }
+
+.text-xs { font-size: 12px; line-height: 16px; }
+.text-sm { font-size: 14px; line-height: 20px; }
+.text-base { font-size: 16px; line-height: 24px; }
+.text-lg { font-size: 20px; line-height: 28px; }
+.text-xl { font-size: 24px; line-height: 32px; }
+.text-2xl { font-size: 32px; line-height: 40px; }
+
+.font-regular { font-weight: 400; }
+.font-medium { font-weight: 500; }
+.font-semibold { font-weight: 600; }
+.font-bold { font-weight: 700; }
+
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+.text-right { text-align: right; }
+
+// 背景色类
+.bg-white { background-color: #FFFFFF; }
+.bg-gray { background-color: #F8F8F8; }
+.bg-primary { background-color: #FF6B35; }
+.bg-primary-light { background-color: #FFE5DD; }
+
+// 圆角类
+.rounded-s { border-radius: 8px; }
+.rounded-m { border-radius: 12px; }
+.rounded-l { border-radius: 16px; }
+.rounded-full { border-radius: 50%; }
+
+// 阴影类
+.shadow-card {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.shadow-elevated {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+// 分割线
+.divider {
+  height: 1px;
+  background-color: #E5E5E5;
+}
+
+.divider-vertical {
+  width: 1px;
+  background-color: #E5E5E5;
+}
+
+// 卡片
+.card {
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+// 按钮基础样式
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  transition: all 0.2s;
+  border: none;
+  min-height: 44px;
+  
+  &:active {
+    transform: scale(0.95);
+    opacity: 0.9;
+  }
+}
+
+.btn-primary {
+  background-color: #FF6B35;
+  color: #FFFFFF;
+}
+
+.btn-secondary {
+  background-color: #F8F8F8;
+  color: #1A1A1A;
+}
+
+.btn-outline {
+  background-color: transparent;
+  border: 1px solid #E5E5E5;
+  color: #1A1A1A;
+}
+
+.btn-text {
+  background-color: transparent;
+  color: #FF6B35;
+  padding: 8px 16px;
+}
+
+.btn-disabled {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+// 输入框
+.input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #E5E5E5;
+  border-radius: 8px;
+  font-size: 16px;
+  line-height: 24px;
+  background-color: #FFFFFF;
+  
+  &:focus {
+    border-color: #FF6B35;
+    outline: none;
+  }
+  
+  &::placeholder {
+    color: #AAAAAA;
+  }
+}
+
+// 空状态
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 24px;
+  
+  &__icon {
+    width: 120px;
+    height: 120px;
+    margin-bottom: 16px;
+    opacity: 0.3;
+  }
+  
+  &__text {
+    font-size: 14px;
+    color: #666666;
+    margin-bottom: 24px;
+  }
+}
+
+// 加载状态
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+// 骨架屏
+.skeleton {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: skeleton-loading 1.5s ease-in-out infinite;
+  border-radius: 4px;
+}
+
+@keyframes skeleton-loading {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+// 浮动按钮
+.fab {
+  position: fixed;
+  right: 16px;
+  bottom: 80px;
+  width: 56px;
+  height: 56px;
+  border-radius: 28px;
+  background-color: #FF6B35;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 16px rgba(255, 107, 53, 0.4);
+  z-index: 100;
+  
+  &:active {
+    transform: scale(0.95);
+  }
+}
+
+// 安全区域
+.safe-area-bottom {
+  padding-bottom: constant(safe-area-inset-bottom);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.safe-area-top {
+  padding-top: constant(safe-area-inset-top);
+  padding-top: env(safe-area-inset-top);
+}

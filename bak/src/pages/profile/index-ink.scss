@@ -1,0 +1,111 @@
+/**
+ * 水墨蓝个人中心样式
+ */
+
+.profile-ink-page {
+  position: relative;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #0F1419 0%, #1A1F2E 100%);
+}
+
+.ambient-particle-layer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.content-layer {
+  position: relative;
+  z-index: 1;
+  height: 100vh;
+}
+
+.top-spacer {
+  height: 80px;
+}
+
+.bottom-spacer {
+  height: 120px;
+}
+
+.header-section {
+  padding: 0 32px;
+  margin-bottom: 48px;
+}
+
+.page-title {
+  display: block;
+  font-size: 40px;
+  font-weight: 300;
+  color: #E5E7EB;
+  letter-spacing: 4px;
+  margin-bottom: 8px;
+}
+
+.page-subtitle {
+  display: block;
+  font-size: 14px;
+  font-weight: 300;
+  color: #9CA3AF;
+  letter-spacing: 2px;
+}
+
+.stats-section {
+  padding: 0 24px;
+  margin-bottom: 32px;
+  display: flex;
+  gap: 12px;
+}
+
+.stat-card {
+  flex: 1;
+  background: rgba(58, 69, 86, 0.15);
+  border: 1px solid rgba(107, 114, 128, 0.08);
+  border-radius: 12px;
+  padding: 24px 16px;
+  text-align: center;
+}
+
+.stat-value {
+  display: block;
+  font-size: 32px;
+  font-weight: 300;
+  color: #E5E7EB;
+  margin-bottom: 8px;
+}
+
+.stat-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 300;
+  color: #6B7280;
+  letter-spacing: 0.5px;
+}
+
+.menu-section {
+  padding: 0 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.menu-item {
+  background: rgba(58, 69, 86, 0.15);
+  border: 1px solid rgba(107, 114, 128, 0.08);
+  border-radius: 8px;
+  padding: 20px;
+  
+  &:active {
+    background: rgba(58, 69, 86, 0.25);
+  }
+}
+
+.menu-text {
+  font-size: 15px;
+  font-weight: 300;
+  color: #E5E7EB;
+}

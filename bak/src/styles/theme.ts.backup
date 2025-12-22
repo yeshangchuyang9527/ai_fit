@@ -1,0 +1,85 @@
+/**
+ * 设计系统 - 主题配置
+ * 遵循克制美学,通过字体和间距建立视觉层级
+ */
+
+export const Colors = {
+  // 主色调
+  primary: '#FF6B35',
+  primaryHover: '#E55A2B',
+  primaryLight: '#FFE5DD',
+
+  // 文字颜色
+  textPrimary: '#1A1A1A',
+  textSecondary: '#666666',
+  textDisabled: '#AAAAAA',
+
+  // 背景颜色
+  background: '#FFFFFF',
+  backgroundSecondary: '#F8F8F8',
+  
+  // 卡片和分割线
+  card: '#FFFFFF',
+  divider: '#E5E5E5',
+
+  // 功能色
+  success: '#34C759',
+  warning: '#FF9500',
+  error: '#FF3B30',
+  info: '#007AFF',
+}
+
+export const FontSizes = {
+  titleLarge: 32,
+  title: 24,
+  subtitle: 20,
+  body: 16,
+  bodySmall: 14,
+  caption: 12,
+}
+
+export const LineHeights = {
+  titleLarge: 40,
+  title: 32,
+  subtitle: 28,
+  body: 24,
+  bodySmall: 20,
+  caption: 16,
+}
+
+export const FontWeights = {
+  regular: 400,
+  medium: 500,
+  semibold: 600,
+  bold: 700,
+}
+
+export const Spacing = {
+  xs: 4,
+  s: 8,
+  m: 12,
+  l: 16,
+  xl: 24,
+  xxl: 32,
+  xxxl: 48,
+}
+
+export const BorderRadius = {
+  button: 8,
+  card: 12,
+  input: 8,
+  sheet: 16,
+  avatar: '50%',
+}
+
+export const Shadows = {
+  card: '0 2px 8px rgba(0, 0, 0, 0.08)',
+  elevated: '0 4px 16px rgba(0, 0, 0, 0.12)',
+}
+
+export const ZIndex = {
+  base: 1,
+  dropdown: 10,
+  modal: 100,
+  toast: 1000,
+}

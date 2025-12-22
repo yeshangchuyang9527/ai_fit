@@ -1,0 +1,250 @@
+/**
+ * 快速记录训练页样式
+ * 
+ * 设计原则:
+ * - 大输入框,易点击
+ * - 清晰层级,不拥挤
+ * - 键盘不遮挡核心操作
+ * - 轻反馈,不打断流程
+ */
+
+.quick-record-page {
+  min-height: 100vh;
+  background-color: #F8FAFC;
+  display: flex;
+  flex-direction: column;
+}
+
+// 顶部操作栏
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background-color: #FFFFFF;
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.back-icon {
+  font-size: 28px;
+  color: #2563EB;
+  font-weight: 300;
+}
+
+.back-text {
+  font-size: 16px;
+  color: #2563EB;
+}
+
+.header-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: #0F172A;
+}
+
+.header-right {
+  min-width: 60px;
+  text-align: right;
+}
+
+.finish-text {
+  font-size: 16px;
+  color: #2563EB;
+  font-weight: 500;
+}
+
+// 内容区
+.content {
+  flex: 1;
+  padding-bottom: 80px;
+}
+
+.section {
+  margin-top: 12px;
+  padding: 16px;
+  background-color: #FFFFFF;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.section-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #0F172A;
+  margin-bottom: 16px;
+}
+
+.use-last {
+  font-size: 14px;
+  color: #2563EB;
+  font-weight: 500;
+}
+
+// 动作列表
+.exercise-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.exercise-item {
+  padding: 16px;
+  background-color: #F8FAFC;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  transition: all 200ms cubic-bezier(0.4, 0, 0.2, 1);
+  
+  &:active {
+    transform: scale(0.98);
+  }
+  
+  &.active {
+    background-color: #DBEAFE;
+    border-color: #2563EB;
+  }
+}
+
+.exercise-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #0F172A;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.exercise-last {
+  font-size: 12px;
+  color: #64748B;
+}
+
+// 输入网格
+.input-grid {
+  display: flex;
+  gap: 12px;
+}
+
+.input-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px 12px;
+  background-color: #F8FAFC;
+  border-radius: 8px;
+}
+
+.input-label {
+  font-size: 12px;
+  color: #64748B;
+  margin-bottom: 8px;
+}
+
+.input-field {
+  width: 100%;
+  height: 40px;
+  font-size: 24px;
+  font-weight: 600;
+  color: #2563EB;
+  text-align: center;
+  border: none;
+  background: transparent;
+}
+
+.input-unit {
+  font-size: 12px;
+  color: #64748B;
+  margin-top: 4px;
+}
+
+// 更多设置
+.more-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px;
+  margin-top: 16px;
+  border-top: 1px solid #E2E8F0;
+}
+
+.more-text {
+  font-size: 14px;
+  color: #64748B;
+}
+
+.more-icon {
+  font-size: 12px;
+  color: #64748B;
+}
+
+.more-section {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #E2E8F0;
+}
+
+.input-row {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.input-textarea {
+  width: 100%;
+  min-height: 60px;
+  padding: 12px;
+  background-color: #F8FAFC;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #0F172A;
+}
+
+// 底部保存按钮
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 12px 16px;
+  background-color: #FFFFFF;
+  border-top: 1px solid #E2E8F0;
+  padding-bottom: calc(12px + env(safe-area-inset-bottom));
+}
+
+.save-btn {
+  width: 100%;
+  height: 48px;
+  background-color: #2563EB;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 200ms cubic-bezier(0.4, 0, 0.2, 1);
+  
+  &:active {
+    transform: scale(0.98);
+    background-color: #1D4ED8;
+  }
+  
+  &.saving {
+    opacity: 0.6;
+    pointer-events: none;
+  }
+}
+
+.save-text {
+  font-size: 16px;
+  font-weight: 600;
+  color: #FFFFFF;
+}

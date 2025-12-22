@@ -1,0 +1,97 @@
+/**
+ * 水墨蓝社区页样式
+ */
+
+.community-ink-page {
+  position: relative;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #0F1419 0%, #1A1F2E 100%);
+}
+
+.ambient-particle-layer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.content-layer {
+  position: relative;
+  z-index: 1;
+  height: 100vh;
+}
+
+.top-spacer {
+  height: 80px;
+}
+
+.bottom-spacer {
+  height: 120px;
+}
+
+.header-section {
+  padding: 0 32px;
+  margin-bottom: 32px;
+}
+
+.page-title {
+  display: block;
+  font-size: 40px;
+  font-weight: 300;
+  color: #E5E7EB;
+  letter-spacing: 4px;
+  margin-bottom: 8px;
+}
+
+.page-subtitle {
+  display: block;
+  font-size: 14px;
+  font-weight: 300;
+  color: #9CA3AF;
+  letter-spacing: 2px;
+}
+
+.posts-section {
+  padding: 0 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.post-card {
+  background: rgba(58, 69, 86, 0.15);
+  border: 1px solid rgba(107, 114, 128, 0.08);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.post-author {
+  display: block;
+  font-size: 14px;
+  font-weight: 400;
+  color: #D1D5DB;
+  margin-bottom: 12px;
+}
+
+.post-content {
+  display: block;
+  font-size: 15px;
+  font-weight: 300;
+  color: #E5E7EB;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.post-meta {
+  display: flex;
+  gap: 16px;
+}
+
+.meta-text {
+  font-size: 13px;
+  font-weight: 300;
+  color: #6B7280;
+}
